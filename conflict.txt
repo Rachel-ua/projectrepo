@@ -1,1 +1,1 @@
-"Original text on main branch."
+"This is a different change on the main branch."
